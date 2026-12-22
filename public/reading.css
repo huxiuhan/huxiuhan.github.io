@@ -1,0 +1,17 @@
+:root{--secondary:#596776;--faint:#152c431c}
+#intro .projectName,.era article div>a,.letters a,.heading a,.thought-head a,.essay>a,.essay .zh>a,footer a,#next{text-decoration:underline;text-underline-offset:.28em;text-decoration-thickness:1px;text-decoration-color:color-mix(in srgb,currentColor 38%,transparent)}
+#intro .projectName:hover,.era article div>a:hover,.letters a:hover,.heading a:hover,.thought-head a:hover,footer a:hover,#next:hover{text-decoration-color:currentColor}
+.era article div>a,.heading a,.thought-head a,footer a{color:var(--secondary);font:15px/1.6 var(--serif)}
+.era article div>a:hover,.note:hover,.thought-head a:hover{color:var(--red)}
+.era article+article,.era,.proofs{border-color:var(--faint)}
+.proofs .strip a[aria-current=true] img{outline:none}
+.proofs .strip a[aria-current=true]{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}
+#writing,#about,#next-step{width:min(89%,1040px);padding:42px 0 66px}
+#writing .note,.journal blockquote{display:grid;grid-template-columns:145px 1fr;gap:12px;align-items:baseline;padding:20px 0;margin:0;border:none;border-top:1px solid var(--faint);line-height:1.45;font-size:23px}
+#writing .note time,.journal blockquote time{font:14px/1.7 var(--serif);color:var(--secondary);font-variant-numeric:tabular-nums;letter-spacing:.025em;width:auto;white-space:nowrap}
+#writing .journal{max-width:none;margin:64px 0 0}
+.thought-head{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:16px}
+.thought-head h3{font:36px/1.3 var(--serif);margin:0}
+.journal blockquote{font-size:18px;line-height:1.9;text-wrap:pretty}
+.letters a{font:22px var(--serif)}
+@media(max-width:700px){#writing,#about,#next-step{padding:28px 0 44px}#writing .journal{margin-top:40px}.thought-head h3{font-size:27px}.thought-head a,.heading a{font-size:14px}#writing .note,.journal blockquote{grid-template-columns:1fr;gap:5px;font-size:20px;padding:16px 0}.journal blockquote{font-size:17px;line-height:1.75}.letters{gap:20px}.letters a{font-size:19px}}
